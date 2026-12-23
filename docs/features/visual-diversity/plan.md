@@ -139,7 +139,7 @@ Acceptance per style: it draws every channel (channel isolation test on rendered
 
 ### Stage 9: evaluator contract
 
-Size: standard. Needs a spec (new `docs/features/evaluation-strategy/spec.md`).
+Size: standard. Needs a spec (new `spec.md` in `docs/features/evaluation-strategy/`).
 
 - `EvaluationBundle` builder with budgets and exclusions; `evaluation-input.json` artifact.
 - `RubricResult` schema and validation, single re-ask, cache, timeouts, error behavior without fallback.
@@ -186,7 +186,7 @@ Acceptance: mapping tests with fixed `RubricResult` fixtures; both strategies pr
 
 Size: small (analysis, no product change). Needs your yes, because it calls an LLM backend.
 
-- Run both strategies on the 12-repository corpus; write `docs/features/visual-diversity/comparison.md` with trait correlations, distances, flat-score measures and a side-by-side contact sheet.
+- Run both strategies on the 12-repository corpus; write `comparison.md` in `docs/features/visual-diversity/` with trait correlations, distances, flat-score measures and a side-by-side contact sheet.
 
 Acceptance: the four criteria in `design.md` "Comparing the strategies". If they fail, the report says which mitigation from "Flat scores, the one real risk" to try next.
 

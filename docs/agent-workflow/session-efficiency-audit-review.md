@@ -67,7 +67,7 @@ Review the audit's factual claims, calculations, source citations, prompt covera
 
 | Check | Result | Notes |
 |---|---|---|
-| Cited product-document path | fail, corrected | Audit cites `docs/features/emotional-repository-portrait-system.md`; actual source is `docs/product/emotional-repository-portrait-system.md`. |
+| Cited product-document path | fail, corrected | Audit cites `emotional-repository-portrait-system.md` under `docs/features/`; actual source is `docs/product/emotional-repository-portrait-system.md`. |
 | Session span and tool counts | pass | Export header is 84.7 minutes; markers count to 108: 80 bash, 12 edit, 11 read, 3 skill, 2 write. |
 | Decision-gap arithmetic | pass with labeling defects | Five listed gaps sum to 33:17 and 39.3%; only 23:07 belongs to answered publication offers. |
 | `{python}` recommendation | fail | `configured_command()` returns `['{python}', '-m', 'pytest', 'tests']`; profile-only change would not run. |
